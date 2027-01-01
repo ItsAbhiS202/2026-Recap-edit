@@ -1,0 +1,68 @@
+{
+  "title": "2026 Dev Travel Wrapped",
+  "handle": "ItsAbhiS202",
+  "duration": 16.0,
+  "fps": 30,
+  "cutTime": 5.233333,
+  "sourcesUsed": [
+    "ChatGPT (GPT-6 saved memory + verified Oct/Dec 2026 chats)",
+    "Google Gemini (long-term memory + verified Oct-Dec 2026 summaries)",
+    "GitHub API (ItsAbhiS202 public & private 2026 repos: 110+ commits)",
+    "Perplexity (Comet browser — inaccessible from session, noted honestly)"
+  ],
+  "githubStats": {
+    "reposActive2026": [
+      "AI-Solutions",
+      "Ai-Solutions-Demo-App",
+      "ItsAbhiS202.github.io",
+      "ItsAbhiS202",
+      "2026-Recap-edit"
+    ],
+    "commits2026": 110,
+    "languagesBytes": {
+      "JavaScript": 2005586,
+      "TypeScript": 599543,
+      "HTML": 170781,
+      "CSS": 17727,
+      "PHP": 8121,
+      "Batchfile": 490
+    },
+    "languagesPercent": [
+      { "name": "JavaScript", "pct": 71.6, "color": "#f7df1e" },
+      { "name": "TypeScript", "pct": 21.4, "color": "#3178c6" },
+      { "name": "HTML", "pct": 6.1, "color": "#e34f26" },
+      { "name": "CSS", "pct": 0.6, "color": "#38bdf8" },
+      { "name": "PHP", "pct": 0.3, "color": "#8892be" },
+      { "name": "Batch", "pct": 0.1, "color": "#94a3b8" }
+    ],
+    "additionalProjectLanguages": ["Python", "C"]
+  },
+  "nodes": [
+    { "id": "antigravity", "label": "Antigravity", "sub": "IDE · CLI 1.5.1", "color": "#60a5fa", "pos": [0.0, 0.92, 1.35] },
+    { "id": "gemini", "label": "Gemini", "sub": "AI Studio · Nano", "color": "#a78bfa", "pos": [1.18, 0.78, 0.72] },
+    { "id": "chatgpt", "label": "ChatGPT", "sub": "Planning · Prompts", "color": "#34d399", "pos": [-1.18, 0.72, 0.78] },
+    { "id": "vscode", "label": "VS Code", "sub": "TS · WebGL · UI", "color": "#38bdf8", "pos": [-1.32, -0.05, 0.92] },
+    { "id": "github", "label": "GitHub", "sub": "110+ Commits", "color": "#e2e8f0", "pos": [1.28, -0.08, 0.94] },
+    { "id": "aftereffects", "label": "After Effects", "sub": "@abhi_after.hours", "color": "#c084fc", "pos": [-0.88, -0.88, 1.02] },
+    { "id": "termux", "label": "Termux", "sub": "Android · STB Mod", "color": "#fbbf24", "pos": [0.0, -1.12, 1.08] },
+    { "id": "firebase", "label": "Firebase", "sub": "Auth · RBAC · DB", "color": "#fb923c", "pos": [0.92, -0.82, 0.98] },
+    { "id": "cloudflare", "label": "Cloudflare", "sub": "Pages · Tunnel", "color": "#f97316", "pos": [0.68, 0.18, 1.48] },
+    { "id": "wsl", "label": "WSL2 / Docker", "sub": "Ubuntu · Zorin OS", "color": "#22d3ee", "pos": [-0.68, 0.18, 1.46] }
+  ],
+  "milestones": [
+    { "month": "JANUARY", "short": "J", "day": 12, "from": "gemini", "to": "antigravity", "pill": "CREATIVE TECH STACK", "badge": "NEW" },
+    { "month": "FEBRUARY", "short": "F", "day": 42, "from": "vscode", "to": "chatgpt", "pill": "AURA AI AGENT BUILD", "badge": "DEV" },
+    { "month": "MARCH", "short": "M", "day": 74, "from": "aftereffects", "to": "gemini", "pill": "LAUNCHED @ABHI_AFTER.HOURS", "badge": "LIVE" },
+    { "month": "APRIL", "short": "A", "day": 108, "from": "vscode", "to": "github", "pill": "C MICROPROJECT COMPLETE", "badge": "CODE" },
+    { "month": "MAY", "short": "M", "day": 135, "from": "chatgpt", "to": "antigravity", "pill": "MULTI-MODEL ROUTING", "badge": "AI" },
+    { "month": "JUNE", "short": "J", "day": 168, "from": "wsl", "to": "vscode", "pill": "ZORIN OS DUAL-BOOT", "badge": "OS" },
+    { "month": "JULY", "short": "J", "day": 201, "from": "gemini", "to": "chatgpt", "pill": "AGRI CCTV PITCH DECK", "badge": "DPR" },
+    { "month": "AUGUST", "short": "A", "day": 222, "from": "vscode", "to": "github", "pill": "GITHUB.IO LIVE", "badge": "WEB" },
+    { "month": "SEPTEMBER", "short": "S", "day": 258, "from": "gemini", "to": "cloudflare", "pill": "100+ PART PC CATALOG", "badge": "DATA" },
+    { "month": "OCTOBER", "short": "O", "day": 298, "from": "chatgpt", "to": "firebase", "pill": "PORTFOLIO & RBAC SETUP", "badge": "APP" },
+    { "month": "NOVEMBER", "short": "N", "day": 321, "from": "termux", "to": "wsl", "pill": "STB WORKSTATION MOD", "badge": "MOD" },
+    { "month": "DECEMBER", "short": "D", "day": 343, "from": "vscode", "to": "antigravity", "pill": "BLUE LILIES · 1:26 AM", "badge": "3D" },
+    { "month": "DECEMBER", "short": "D", "day": 350, "from": "firebase", "to": "cloudflare", "pill": "SILENT PDF WHATSAPP", "badge": "SHIP" },
+    { "month": "DECEMBER", "short": "D", "day": 363, "from": "termux", "to": "github", "pill": "CURATED 49 AI SKILLS", "badge": "WIN" }
+  ]
+}

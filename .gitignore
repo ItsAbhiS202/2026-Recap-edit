@@ -1,0 +1,19 @@
+# Private local AI/browser history exports (NEVER commit!)
+History Data/
+*.zip
+*.xlsx
+conversations-*.json
+
+# Dependencies & HyperFrames build/snapshot caches
+recap-3d/node_modules/
+recap-3d/.hyperframes/
+node_modules/
+.hyperframes/
+
+# Raw source clips (graded hook clip & final render live cleanly in repo)
+20270101_003048.mp4
+Video by nitin_.kohli.nx.mp4
+
+# OS junk
+.DS_Store
+Thumbs.db

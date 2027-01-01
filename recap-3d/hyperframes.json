@@ -1,0 +1,9 @@
+{
+  "name": "2026-dev-travel-wrapped-3d",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 16
+}
